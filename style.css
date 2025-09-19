@@ -1,0 +1,142 @@
+
+.Container{
+
+    display: flex;
+    justify-content: center;
+    gap: 50px;
+    margin-top: 40px;
+}
+
+
+.img-thumbnail{
+    width: 300px;
+    height: 450px;
+    border: 3px solid #000000;
+}
+
+.text-box {
+    background-color:  #b9b5b5;
+    border: 0px solid #ccc;
+    border-radius: 0px;
+    padding: 26px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.07);
+    max-width: 500px;
+    font-family: 'Times New Roman', Times, serif;
+    font-size: 1.1rem;
+}
+
+
+.personal{
+    font-family:'Times New Roman', Times, serif;
+    font-weight: 700;
+    letter-spacing: 1px;
+    color: #222; 
+}
+
+body {
+    background-color: #b9b5b5;
+}
+
+.navbar {
+    background-color: #e4dddd !important;
+}
+
+.text-box {
+    background-color:  #b9b5b5;
+    border: 0px solid #ccc;
+    border-radius: 0px;
+    padding: 26px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.07);
+    max-width: 500px;
+}
+
+.carousel {
+    max-width: 600px;
+    margin: 40px auto; 
+    border-radius: 12px;
+    overflow: hidden;
+}
+
+.carousel-control-prev-icon,
+.carousel-control-next-icon {
+    width: 3rem;
+    height: 3rem;
+    background-size: 100% 100%;
+    filter: invert(1) drop-shadow(0 0 2px #000); /* Hace la flecha blanca con sombra */
+}
+
+.carousel-control-prev,
+.carousel-control-next {
+    opacity: 1;
+    background: rgba(0,0,0,0.3); /* Fondo semitransparente para mejor visibilidad */
+    border-radius: 50%;
+    width: 3.5rem;
+    height: 3.5rem;
+    top: 50%;
+    transform: translateY(-50%);
+}
+
+.carousel img {
+    object-fit: cover;
+    height: 350px; /
+}
+
+.Skills {
+    text-align: center;
+    margin-top: 50px;
+    font-family: Arial, sans-serif;
+}
+
+.text-box-row {
+    display: flex;
+    justify-content: center;
+    gap: 32px;
+    margin: 40px 0;
+    flex-wrap: wrap; 
+}
+
+.my-4 {
+    border-top: 5px solid #000000;
+    margin-top: 50px; 
+}
+
+.Experience {
+    text-align: center;
+    margin-top: 50px;
+    font-family:'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif
+}
+
+.text-box-row .text-box {
+    display: flex;
+    justify-content: center;
+    gap: 32px;
+    margin: 40px;
+    flex-wrap: wrap;
+}
+
+.service-img {
+    width: 300px; 
+    height: 300px; 
+    object-fit: cover; 
+    margin: 2px; 
+}
+
+.footer {
+    background: #b9b5b5; 
+    color: #222;
+    text-align: center;
+    padding: 24px 0 16px 0;
+    margin-top: 40px;
+    border-top: 2px solid #aaa;
+    font-size: 1.1rem;
+    letter-spacing: 1px;
+    box-shadow: 0 -2px 8px rgba(0,0,0,0.07);
+}
+
+.footer p {
+    margin: 0;
+    font-weight: 500;
+    letter-spacing: 1px;
+}
+
+
